@@ -1,0 +1,16 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0c0e13;--bg2:#13161f;--bg3:#191d29;
+  --b1:#232839;--b2:#2d3450;
+  --tx:#e6e9f4;--tx2:#828aa8;--tx3:#4e5672;
+  --acc:#f5a623;--acc2:#e8921a;
+  --grn:#27ae60;--red:#e74c3c;--blu:#3498db;
+  --ff:'Syne',sans-serif;--fm:'DM Mono',monospace;
+  --r:8px;--rl:14px;
+}
+html{font-size:16px}
+body{background:var(--bg);color:var(--tx);font-family:var(--ff);min-height:100vh;-webkit-font-smoothing:antialiased}
+::selection{background:var(--acc);color:#000}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:var(--b2);border-radius:3px}
